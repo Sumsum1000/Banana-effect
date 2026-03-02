@@ -1,0 +1,11 @@
+{
+    "asset": "31a62e02363a16e4ab49fe2101b88c7a",
+    "fileName": "0198717c-acb8-7fb8-878d-6f3fd86f8485.pose.json",
+    "prompt": "Create an animation of an object rotating in a loop, positioned 0.3 units above the floor, with a 45-degree tilt on the x-axis and z-axis, and rotating along the y-axis.",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 761229061,
+    "w3CTraceId": "fc1b70e9fea38e9efc2f9269a7392628",
+    "isTrimmed": false
+}
