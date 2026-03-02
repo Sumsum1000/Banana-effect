@@ -1,0 +1,56 @@
+# Unity generated folders
+
+[Ll]ibrary/
+Library_BACK/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Memory captures
+
+MemoryCaptures/
+
+# Asset meta data should stay in Git
+
+# (do NOT ignore .meta files)
+
+# Visual Studio / Rider files
+
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# JetBrains Rider
+
+.idea/
+
+# OS generated files
+
+.DS_Store
+Thumbs.db
+
+# Unity Cloud Build
+
+sysinfo.txt
+
+# Crash reports
+
+crashlytics-build.properties
+
+# Build files
+
+*.apk
+*.aab
